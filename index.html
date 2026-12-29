@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="International News Connect - a clean, responsive world news website template.">
+  <title>International News Connect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="topline"><span>INTERNATIONAL NEWS CONNECT</span><span id="today"></span></div>
+    <div class="brand-row">
+      <a class="brand" href="#" aria-label="International News Connect home"><span class="brand-mark">INC</span><span>International <b>News Connect</b></span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#latest">Latest</a><a href="#world">World</a><a href="#india">India</a>
+        <a href="#business">Business</a><a href="#technology">Technology</a><a href="#sports">Sports</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#latest">Latest</a><a href="#world">World</a><a href="#india">India</a>
+      <a href="#business">Business</a><a href="#technology">Technology</a><a href="#sports">Sports</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR WORLD. YOUR NEWS.</p>
+        <h1>Stay informed.<br><em>Stay connected.</em></h1>
+        <p class="hero-sub">A clear view of the stories shaping our world — all in one place.</p>
+        <a class="primary-btn" href="#latest">Explore the headlines <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-label="Abstract illustration of global connections">
+        <div class="globe">◎</div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <span class="pin pin-a">●</span><span class="pin pin-b">●</span><span class="pin pin-c">●</span>
+        <span class="art-label">NEWS<br>WITHOUT<br>BORDERS</span>
+      </div>
+    </section>
+
+    <section class="ticker"><span class="ticker-label">IN FOCUS</span><div>Independent thinking • Global perspectives • Stories that matter</div></section>
+
+    <section class="content-section" id="latest">
+      <div class="section-heading"><div><p class="eyebrow">THE DAILY BRIEFING</p><h2>Latest headlines</h2></div><span class="section-note">Explore stories by topic</span></div>
+      <div class="toolbar">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search headlines..." aria-label="Search headlines"></label>
+        <div class="filters" id="filters">
+          <button class="filter active" data-category="All">All</button>
+          <button class="filter" data-category="World">World</button>
+          <button class="filter" data-category="India">India</button>
+          <button class="filter" data-category="Business">Business</button>
+          <button class="filter" data-category="Technology">Technology</button>
+          <button class="filter" data-category="Sports">Sports</button>
+        </div>
+      </div>
+      <div class="news-grid" id="newsGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No stories match your search. Try another keyword or category.</p>
+    </section>
+
+    <section class="newsletter">
+      <div><p class="eyebrow">THE BIG PICTURE, IN YOUR INBOX</p><h2>Make sense of the world.</h2><p>Get a concise roundup of important stories. This demo form does not send or store subscriptions.</p></div>
+      <form id="newsletterForm"><label class="sr-only" for="email">Email address</label><input id="email" type="email" placeholder="Your email address" required><button type="submit">Sign me up →</button><small id="formMessage" aria-live="polite"></small></form>
+    </section>
+  </main>
+
+  <footer><a class="footer-brand" href="#">INC / International News Connect</a><p>Clear perspectives. Connected world.</p><small>© <span id="year"></span> International News Connect. Demo website template.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
